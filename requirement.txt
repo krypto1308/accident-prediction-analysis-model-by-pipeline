@@ -1,0 +1,11 @@
+
+
+## 📄 `requirements.txt`
+
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+streamlit
+pickle-mixin
