@@ -24,8 +24,8 @@ def pred(Day_of_week, Age_band_of_driver, Sex_of_driver, Educational_level, Vehi
     results = pipe.predict(features)
     return results
 
-pipe = pickle.load(open('accident/pipe.pkl','rb'))
-img = Image.open('accident/pipe_image.png')
+pipe = pickle.load(open('pipe.pkl','rb'))
+img = Image.open('pipe_image.png')
 
 
 
